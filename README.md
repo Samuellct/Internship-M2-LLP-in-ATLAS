@@ -4,6 +4,8 @@
 
 This repo contains the simulation framework and analysis routines developed during my Master 2 research internship at the Laboratoire de Physique de Clermont, focused on assessing the observability of Long-Lived Particles with the upgraded ATLAS detector at the High-Luminosity LHC.
 
+Project page: [samuel-lecomte.fr](https://www.samuel-lecomte.fr/en/projects/internship/internship-m2)
+
 ## Context
 
 The Standard Model (SM) successfully describes fundamental interactions but cannot account for dark matter, matter-antimatter asymmetry, or neutrino masses. Many Beyond Standard Model (BSM) theories predict Long-Lived Particles, which are particles with macroscopic decay lengths due to suppressed couplings or restricted phase space. These particles decay far from the primary vertex, producing displaced vertices or kinked tracks that standard reconstruction algorithms often miss.
